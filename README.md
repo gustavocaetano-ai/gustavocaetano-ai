@@ -7,9 +7,10 @@ I coordinate digital operations at scale (300+ live classes per week, up to 12 s
 
 ## Projects / Projetos
 - [**Beija-Flor**](https://github.com/gustavocaetano-ai/beija-flor): shift-management system for live-class moderation (case study).
+- [**Pólen**](https://github.com/gustavocaetano-ai/polen): Python + Selenium automation that audits and bulk-posts weekly lesson plans (code sample).
 - [**Wolbachia**](https://github.com/gustavocaetano-ai/wolbachia): bioinformatics pipeline template from a UFMG course (FastQC, Trim Galore, Bowtie, samtools).
 
 ## Stack
-Python · Google Apps Script · Bash · Claude (AI-assisted development)
+Python · Google Apps Script · Selenium · Bash · Claude (AI-assisted development)
 
 [LinkedIn](https://www.linkedin.com/in/gucaetano)
